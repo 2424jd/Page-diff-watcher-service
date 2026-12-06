@@ -1,0 +1,1 @@
+{"description":"License server for Page Diff Watcher Pro — verifies license keys, mints keys on Stripe checkout, and emails them via Resend.","engines":{"node":">=18"},"license":"UNLICENSED","main":"verify-server.js","name":"page-diff-watcher-license-server","private":true,"scripts":{"start":"node verify-server.js"},"version":"1.0.0"}
